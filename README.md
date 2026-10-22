@@ -92,7 +92,7 @@ Follow these steps to get the City-Zen backend running on your local machine.
 1.  **Clone the repository:**
 
     ```bash
-    git clone [https://github.com/your-username/city-zen-backend.git](https://github.com/your-username/city-zen-backend.git)
+    git clone https://github.com/aayu22010/City-Zen.git
     cd city-zen-backend/backend
     ```
 
